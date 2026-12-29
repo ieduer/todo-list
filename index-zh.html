@@ -683,10 +683,6 @@
         })
     </script>
     <script>
-        // 调用 fetch 方法从 localStorage 获取数据
-        var fetchedTodos = todoStorage.fetch();
-        // 在控制台打印获取到的数据
-        // console.log("Stored Todos:", fetchedTodos);
         const handleClickDownload = () => {
             const todosText = JSON.stringify(todoStorage.fetch(), null, 2);
             const date = new Date().toISOString().replace(/-|:|\.\d+/g, '');

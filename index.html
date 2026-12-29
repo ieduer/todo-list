@@ -785,9 +785,6 @@
                 })
         </script>
         <script>
-            // Fetch data from localStorage
-            var fetchedTodos = todoStorage.fetch();
-
             const handleClickDownload = () => {
                 const todosText = JSON.stringify(todoStorage.fetch(), null, 2);
                 const date = new Date().toISOString().replace(/-|:|\.\d+/g, '');
